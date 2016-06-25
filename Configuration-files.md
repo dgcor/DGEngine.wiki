@@ -53,3 +53,105 @@ Default value is `true`.
 Default value is `false`.
 
 **init** - initializes (opens) the game window. call only once at game initialization.
+
+To see all of the supported options, see:
+
+https://github.com/dgengin/DGEngine/blob/master/src/Parser/ParseFile.cpp
+
+### action
+```json
+"action": {
+  "name": "if.fileExists",
+  ...
+}
+```
+To see more about actions, check the [[Actions|Actions]] wiki page.
+
+### mount
+```json
+"mountFile": {
+  "file": "DIABDAT.zip",
+  "append": true
+}
+```
+
+`file` - Relative path in relation to the initial game file's path used. Required.  
+`append` - Append to game file's search path. Use to define the order in which to search for game files when mounting multiple archives. Default is `false`.  
+`mount` - Path to mount the archive in. Use to mount in a path different from root. Default is ``.  
+
+## Resource Loading
+
+Resources must be loaded before using them. The same resource can be used with many drawables.  
+All resources have the following (one exception):
+
+`id` - Resource id used when creating a drawable that uses the resource. Required.  
+`file` - Resource full file path on disk. Required.  
+
+Here is a list of resources currently supported:
+
+```
+audio
+bitmapFont
+celFile
+celTexture
+font
+palette
+sound
+texture
+```
+
+### font
+```json
+"font": {
+  "id": "liberationSerif",
+  "file": "res/LiberationSerif-Regular.ttf"
+}
+```
+
+### texture
+```json
+"texture": {
+  "id": "smlogo",
+  "file": "ui_art/smlogo.pcx",
+  "mask": "0x00FF00"
+}
+```
+
+`mask` - colour to use as transparent mask. Optional.  
+
+## Drawables
+
+Drawables are shown on screen. They implement the `UIObject` interface.  
+All drawables have the following:
+
+`id` - Drawable id. Required.  
+`anchor` - Anchor. Default is `["top", "left"]`.  
+`position` - Position on screen. Default is `[0, 0]`.  
+`visible` - Visible flag. Default is `true`.  
+
+### animation
+```json
+"animation": {
+  "id": "smlogo",
+  "texture": "smlogo",
+  "frames": 15,
+  "position": [125, 0],
+  "anchor": "none",
+  "refresh": 50
+}
+```
+
+`texture` - Animation texture. Required.  
+`frames` - Number of frames. Animation textures will be vertically split by this number to animate.  
+`refresh` - Refresh rate in milliseconds. Default is `50`.  
+
+### image
+```json
+"image": {
+  "id": "mainmenu",
+  "texture": "mainmenu",
+  "anchor": "none"
+}
+```
+
+`texture` - Image texture. Required.  
