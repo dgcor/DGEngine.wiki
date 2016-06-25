@@ -22,6 +22,10 @@ Run the game like this:
 
 `DGEngine.exe gamefiles`
 
+### Configuration files
+
+You can see more information about configuration files [[here|Configuration-files]].
+
 ### Current Status
 
 The engine with the gamefiles provided mimics all of the original game's menus (pixel perfectly)
@@ -31,12 +35,7 @@ What's missing is basically all inside the game itself (items, players, spells, 
 Everything else (apart from multi player) is done. You can even set the music volume when the game
 is playing and the music will stop/restart if the volume reaches 0, just like the original (and it will persist that information).
 
-This wiki will be updated with more detailed information about the project,
-such as how to alter the game files, what is implemented, what's missing,
-the project's vision, etc.
-
-Right now, the engine runs on Linux and Windows.
-It builds on android but is not yet playable.
+Right now, the engine runs on Android, Linux and Windows.
 
 Other projects used in DGEngine:
 * PhysicsFS
