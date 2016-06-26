@@ -48,3 +48,7 @@ Other projects used in DGEngine:
 
 The project's vision is to become an RPG game engine, that just happens to be able to run Diablo, given the appropriate game files.  
 This means that nothing can be hard coded in the game.
+
+### Contributing
+
+See how to contribute [[here|Contributing]].
