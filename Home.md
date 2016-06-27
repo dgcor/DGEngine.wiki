@@ -24,11 +24,18 @@ Run the game like this:
 
 ### Play using Diablo Battle.net Beta - ISO File
 
-You can download a beta version of Diablo and use the provided DIABDAT.MPQ.  
+You can download a beta version of Diablo and use the provided `DIABDAT.MPQ`.  
 Get it from [[here|http://www.diablo-evolution.net/index.php?pageid=files]].
 
-The files in the beta are not the same as in the original, so some things don't show (cursor, etc)
-and loading the town level will crash the app, but you can use these if you want to try the engine or if you want to create mods using the beta files.
+Extract the files inside `DIABDAT.MPQ` using this tool:  
+http://zezula.net/en/mpq/download.html  
+Note: you can get this tool from the first link as well.  
+If you need the games list files to extract from the MPQ, go to the first link and download them from there.
+
+Compress those files into a .ZIP archive, or leave the extracted folder DIABDAT next
+to the `DGEngine.exe` and `main.json` files.
+
+The files in the beta are not the same as in the original, so some things don't show (scrollbars on hero selection, heros on the town level, etc), but you can use these to load the town level and see what's the engine's progress.
 
 ### Configuration files
 
