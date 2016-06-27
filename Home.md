@@ -22,6 +22,14 @@ Run the game like this:
 
 `DGEngine.exe gamefiles`
 
+### Play using Diablo Battle.net Beta - ISO File
+
+You can download a beta version of Diablo and use the provided DIABDAT.MPQ.  
+Get it from [[here|http://www.diablo-evolution.net/index.php?pageid=files]].
+
+The files in the beta are not the same as in the original, so some things don't show (cursor, etc)
+and loading the town level will crash the app, but you can use these if you want to try the engine or if you want to create mods using the beta files.
+
 ### Configuration files
 
 You can see more information about configuration files [[here|Configuration-files]].
