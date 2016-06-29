@@ -50,7 +50,7 @@ What's missing is basically all inside the game itself (items, players, spells, 
 Everything else (apart from multi player) is done. You can even set the music volume when the game
 is playing and the music will stop/restart if the volume reaches 0, just like the original (and it will persist that information).
 
-![DGEngine Running Diablo](http://i.imgur.com/93uy7oY.gif?1)
+![DGEngine Running Diablo](http://i.imgur.com/93uy7oY.gif)
 
 Right now, the engine runs on Android, Linux and Windows.
 
