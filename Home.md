@@ -3,8 +3,8 @@
 DGEngine is an implementation of the Diablo 1 game engine.
 It uses JSON files as configuration files.
 
-You need the original Diablo game files either as a zip or a folder
-in order to run the engine.
+You need the original Diablo game files either as an MPQ, zip or folder
+in order to run the engine. MPQ support was added to [[this|https://github.com/dgengin/physfs]] project.
 
 You can create a zip with the original DIABDAT.MPQ using this tool:
 http://zezula.net/en/mpq/download.html
@@ -14,7 +14,7 @@ with the gamefiles.
 
 To run Diablo 1, you need the following:
 
-* DIABDAT.zip
+* DIABDAT.MPQ
 * gamefiles
 * DGEngine.exe
 
@@ -59,6 +59,7 @@ Other projects used in DGEngine:
 * RapidJSON
 * sfeMovie
 * SFML
+* StormLib
 * Variant
 
 ### Vision
