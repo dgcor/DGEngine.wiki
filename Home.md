@@ -44,7 +44,7 @@ You can see more information about configuration files [[here|Configuration-file
 ### Current Status
 
 The engine with the gamefiles provided mimics all of the original game's menus (pixel perfectly)
-and allows you to load levels (right click to go to level 1).
+and allows you to load levels (click on the town passages).
 Most of the effort has been put into getting all the required primitives done to mimic the original's UI.
 What's missing is basically all inside the game itself (items, players, spells, etc).
 Everything else (apart from multi player) is done. You can even set the music volume when the game
@@ -64,7 +64,7 @@ Other projects used in DGEngine:
 
 ### Vision
 
-The project's vision is to become an RPG game engine, that just happens to be able to run Diablo, given the appropriate game files.  
+The project's vision is to become an RPG game engine, that just happens to be able to run Diablo, given the appropriate game files.
 This means that nothing can be hard coded in the game.
 
 ### Contributing
