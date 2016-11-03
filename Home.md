@@ -35,7 +35,7 @@ If you need the games list files to extract from the MPQ, go to the first link a
 Compress those files into a .ZIP archive, or leave the extracted folder DIABDAT next
 to the `DGEngine.exe` and `main.json` files.
 
-The files in the beta are not the same as in the original, so some things don't show (scrollbars on hero selection, heros on the town level, etc), but you can use these to load the town level and see what's the engine's progress.
+The files in the beta are not the same as in the original, so some things don't show (scrollbars on hero selection, etc), but you can use these to load the town level and see what's the engine's progress.
 
 ### Configuration files
 
