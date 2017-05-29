@@ -12,20 +12,37 @@ http://zezula.net/en/mpq/download.html
 You run the engine by passing as an argument the path of the archive/folder
 with the gamefiles.
 
-To run Diablo 1, you need the following:
+To run **Diablo**, you need the following:
 
-* DIABDAT.MPQ
-* gamefiles
 * DGEngine.exe
+* DIABDAT.MPQ
+* gamefilesd
 
 Run the game like this:
 
-`DGEngine.exe gamefiles`
+`DGEngine.exe gamefilesd`
+
+To run **Hellfire**, you need the following:
+
+* DGEngine.exe
+* DIABDAT.MPQ
+* gamefilesd
+* gamefileshf
+* hellfire.mpq
+* hfmonk.mpq
+* hfmusic.mpq
+* hfvoice.mpq
+
+Run the game like this:
+
+`DGEngine.exe gamefileshf`
 
 ### Play using Diablo Battle.net Beta - ISO File
 
 You can download a beta version of Diablo and use the provided `DIABDAT.MPQ`.  
 Get it from [[here|http://www.diablo-evolution.net/index.php?pageid=files]].
+
+Note: The provided Hellfire gamefiles require the original game's `DIABDAT.MPQ`.
 
 Extract the files inside `DIABDAT.MPQ` using this tool:  
 http://zezula.net/en/mpq/download.html  
