@@ -1,6 +1,6 @@
 # Level texture support
 
-The upcoming version of DGEngine (current version at the time of writing: v0.1.21) will support using level/player/etc textures from newer formats such as `png` images.
+DGEngine as of v0.2.0 supports using level/player/etc textures from newer formats such as `png` images.
 
 This image is part of `town.cel` and is saved as an indexed image.
 
