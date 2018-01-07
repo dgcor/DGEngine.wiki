@@ -1,6 +1,6 @@
 # Tiled map support
 
-The upcoming version of DGEngine (current version at the time of writing: v0.1.21) will support loading of TMX maps (saved as JSON) created with Tiled.
+DGEngine as of v0.2.0 supports loading of TMX maps (saved as JSON) created with Tiled.
 
 Tiled - http://www.mapeditor.org/
 
