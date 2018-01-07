@@ -77,7 +77,6 @@ Other projects used in DGEngine:
 * sfeMovie
 * SFML
 * StormLib
-* Variant
 
 ### Vision
 
