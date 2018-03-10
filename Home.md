@@ -14,17 +14,17 @@ with the gamefiles.
 
 To run **Diablo**, you need the following:
 
-* DGEngine.exe
+* DGEngine
 * DIABDAT.MPQ
 * gamefilesd
 
 Run the game like this:
 
-`DGEngine.exe gamefilesd`
+`DGEngine gamefilesd`
 
 To run **Hellfire**, you need the following:
 
-* DGEngine.exe
+* DGEngine
 * DIABDAT.MPQ
 * gamefilesd
 * gamefileshf
@@ -35,7 +35,21 @@ To run **Hellfire**, you need the following:
 
 Run the game like this:
 
-`DGEngine.exe gamefileshf`
+`DGEngine gamefileshf`
+
+### Flare
+
+As of v2.0.1, DGEngine can run using [[Flare|http://flarerpg.org/]] gamefiles.
+
+To run with **Flare**, you need the following (flare/mods):
+
+* fantasycore
+
+Run the game like this:
+
+`DGEngine gamefilesflare`
+
+Flare gamefiles are provided to test the engine and help make it more generic.
 
 ### Play using Diablo Battle.net Beta - ISO File
 
@@ -50,7 +64,7 @@ Note: you can get this tool from the first link as well.
 If you need the games list files to extract from the MPQ, go to the first link and download them from there.
 
 Compress those files into a .ZIP archive, or leave the extracted folder DIABDAT next
-to the `DGEngine.exe` and `main.json` files.
+to the `DGEngine` and `main.json` files.
 
 The files in the beta are not the same as in the original, so some things don't show (scrollbars on hero selection, etc), but you can use these to load the town level and see what's the engine's progress.
 
