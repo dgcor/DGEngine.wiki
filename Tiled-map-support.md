@@ -68,7 +68,7 @@ This is how you would load the Tiled map `town.json`:
     "palette": "town",
     "file": "Nlevels/TownData/Town.CEL",
     "mapSize": [96, 96],
-    "map": { "file": "level/town/town.json", "position": [0, 0] },
+    "map": { "file": "level/town/town.json", "position": [0, 0], "indexOffset": -1 },
     "min": "Nlevels/TownData/Town.MIN",
     "minBlocks": 16,
     "sol": "Nlevels/TownData/Town.SOL"
@@ -77,6 +77,8 @@ This is how you would load the Tiled map `town.json`:
   "load": "level/town/items.json"
 }
 ```
+
+Edit: to support loading Tiled map files from Flare (indexes start at 1), and since tile indexes in diablo start at 0, `indexOffset` was added to shift the indexes. To load tiled maps for Diablo, add `-1` to the indexes.
 
 A Tiled map contains more information than what DGEngine uses. We only load the `data` array with the indexes and the width/height of the map.
 
@@ -99,3 +101,26 @@ A Tiled map contains more information than what DGEngine uses. We only load the 
  "nextobjectid":1,
 ...
 ```
+## Flare Tiled maps
+
+This is how we load town using flare game files:
+
+
+```json
+"level": {
+  "id": "level",
+  "name": "Town Center",
+  "texturePackBottom": "levelBack",
+  "texturePackTop": "levelBack",
+  "map": {
+    "file": "level/town/frontier_outpost.json",
+    "back": "background",
+    "front": "object",
+    "sol": "collision"
+  }
+},
+```
+
+* Back - name of the background layer
+* front - name of the foreground layer
+* sol - name of the collision layer - flare uses a layer to determine if a tile is passable or not
