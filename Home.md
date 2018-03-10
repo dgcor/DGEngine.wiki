@@ -39,6 +39,8 @@ Run the game like this:
 
 ### Flare
 
+![flare](https://user-images.githubusercontent.com/20025614/37241587-65586a1c-2453-11e8-87b8-1956eeb09acd.png)
+
 As of v2.0.1, DGEngine can run using [[Flare|http://flarerpg.org/]] gamefiles.
 
 To run with **Flare**, you need the following (flare/mods):
