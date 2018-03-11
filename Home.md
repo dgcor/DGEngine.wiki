@@ -47,6 +47,8 @@ To run with **Flare**, you need the following (flare/mods):
 
 * fantasycore
 
+**Note:** use version [[0.19|https://github.com/clintbellanger/flare-game/tree/branch0.19]]
+
 Run the game like this:
 
 `DGEngine gamefilesflare`
