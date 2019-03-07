@@ -122,15 +122,35 @@ The background texture pack loads 6 png images (1024 x 1024 pixels) with 16 x 4 
 
 To convert `cel` files to spritesheets, you can use the function defined in `LevelHelper.h`
 
-```cpp
+```cmd
 	// bottomTopOrBoth : -1 for both, 0 for bottom, 1 for top
 	void saveTilesetSprite(const std::string& path,
 		CachedImagePack& imgPack, Min& min, int bottomTopOrBoth, bool skipBlankTiles);
-...
-
-	// exports bottom/top spritesheets
-	LevelHelper::saveTilesetSprite("C:\\images\\bottom\\", imgPack, min, 0, false);
-	LevelHelper::saveTilesetSprite("C:\\images\\top\\", imgPack, min, 1, true);
 ```
 
 I recommend calling this function in `ParseTexturePack.cpp` right before the `LevelHelper::loadTilesetSprite` function.
+
+Since version 0.3.4, you can export tilesets using the following commands:
+
+```shell
+DGEngine --export <archive_files> <file_in_archive> <output_file_or_path>
+
+DGEngine --export-tileset:<min_size> <archive_files> <tileset_cel_file> <output_path>
+DGEngine --export-tileset:<min_size> <archive_files> <tileset_cel_file> <palette_file> <output_path>
+
+DGEngine --export-tileset-bottom
+DGEngine --export-tileset-top
+```
+examples:
+
+```shell
+DGEngine --export-tileset:16 DIABDAT levels/towndata/town.cel Z:\
+DGEngine --export-tileset DIABDAT levels/l1data/l1.cel Z:\
+DGEngine --export-tileset DIABDAT levels/l2data/l2.cel Z:\
+DGEngine --export-tileset DIABDAT levels/l3data/l3.cel Z:\
+DGEngine --export-tileset:16 DIABDAT levels/l4data/l4.cel levels/l4data/l4_1.pal Z:\
+
+DGEngine --export-tileset:16 "DIABDAT|hellfire" NLevels/TownData/TOWN.CEL levels/towndata/town.pal Z:\
+DGEngine --export-tileset "DIABDAT|hellfire" NLevels/L5Data/L5.CEL NLevels/L5Data/L5Base.PAL Z:\
+DGEngine --export-tileset "DIABDAT|hellfire" NLevels/L6Data/L6.CEL NLevels/L6Data/l6base.pal Z:\
+```
