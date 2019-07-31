@@ -41,7 +41,7 @@ Run the game like this:
 
 ![flare](https://user-images.githubusercontent.com/20025614/37241587-65586a1c-2453-11e8-87b8-1956eeb09acd.png)
 
-As of v2.0.1, DGEngine can run using [[Flare|http://flarerpg.org/]] gamefiles.
+As of v0.2.1, DGEngine can run using [[Flare|http://flarerpg.org/]] gamefiles.
 
 To run with **Flare**, you need the following (flare/mods):
 
@@ -71,6 +71,27 @@ Compress those files into a .ZIP archive, or leave the extracted folder DIABDAT 
 to the `DGEngine` and `main.json` files.
 
 The files in the beta are not the same as in the original, so some things don't show (scrollbars on hero selection, etc), but you can use these to load the town level and see what's the engine's progress.
+
+### Diablo 2
+
+![Diablo 2](https://user-images.githubusercontent.com/20025614/62253488-e8734400-b3ed-11e9-9265-d37b89eea241.png)
+
+As of v0.3.7, DGEngine can run using Diablo 2 gamefiles.
+
+To run **Diablo 2**, you need the following:
+
+* DIABDAT
+* d2*
+
+The d2*** MPQ files aren't supported by physfs (only v1 MPQ files are supported)
+You have to use diablo 2's gamefiles extracted into folders.
+If you're using the windows provided binary, adding an external StormLib.dll next to DGEngine.exe will add support for Diablo 2 MPQ files.
+
+Right now, you can load any of diablo 2's assets except level textures.
+
+Run the game like this:
+
+`DGEngine gamefilesd2`
 
 ### Configuration files
 
