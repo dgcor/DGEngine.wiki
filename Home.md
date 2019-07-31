@@ -85,7 +85,7 @@ To run **Diablo 2**, you need the following:
 
 The d2*** MPQ files aren't supported by physfs (only v1 MPQ files are supported)
 You have to use diablo 2's gamefiles extracted into folders.
-If you're using the windows provided binary, adding an external StormLib.dll next to DGEngine.exe will add support for Diablo 2 MPQ files.
+If you're using the windows provided binary, adding an external [[StormLib.dll|https://github.com/ladislav-zezula/StormLib]] next to DGEngine.exe will add support for Diablo 2 MPQ files.
 
 Right now, you can load any of diablo 2's assets except level textures.
 
