@@ -95,6 +95,12 @@ Run the game like this:
 
 `DGEngine gamefilesd2`
 
+If you're using linux or another OS with a case sensitive file system and you're using the extracted MPQ files, rename them to all lowercase like this:
+
+```
+find d2* -depth -exec rename 's/(.*)\/([^\/]*)/$1\/\L$2/' {} \;
+```
+
 ### Configuration files
 
 You can see more information about configuration files [[here|Configuration-files]].
