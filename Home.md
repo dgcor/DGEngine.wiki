@@ -101,6 +101,10 @@ If you're using linux or another OS with a case sensitive file system and you're
 find d2* -depth -exec rename 's/(.*)\/([^\/]*)/$1\/\L$2/' {} \;
 ```
 
+### Portable mode
+
+to run in portable mode, create a folder `portable` next to the DGEngine binary.
+
 ### Configuration files
 
 You can see more information about configuration files [[here|Configuration-files]].
