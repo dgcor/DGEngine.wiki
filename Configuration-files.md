@@ -56,7 +56,7 @@ Default value is `false`.
 
 To see all of the supported options, see:
 
-https://github.com/dgengin/DGEngine/blob/master/src/Parser/ParseFile.cpp
+https://github.com/dgcor/DGEngine/blob/master/src/Parser/ParseFile.cpp
 
 ### action
 ```json
