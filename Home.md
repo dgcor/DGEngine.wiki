@@ -11,8 +11,7 @@ It uses JSON files as configuration files.
 
 [Diablo Extended video](https://user-images.githubusercontent.com/84206890/118375472-63045800-b5b1-11eb-9872-1016610e063f.mp4)
 
-You need the original Diablo game files either as an MPQ, zip or folder
-in order to run the engine. MPQ support was added to [[this|https://github.com/dgengin/physfs]] project.
+You need the original Diablo game files either as an MPQ, zip or folder in order to run the engine.
 
 You can create a zip with the original DIABDAT.MPQ using this tool:
 http://zezula.net/en/mpq/download.html
@@ -97,7 +96,7 @@ To run **Diablo 2**, you need the following:
 
 The d2*** MPQ files aren't supported by physfs (only v1 MPQ files are supported)
 You have to use diablo 2's gamefiles extracted into folders.
-If you're using the windows provided binary, adding an external [[StormLib.dll|https://github.com/ladislav-zezula/StormLib]] next to DGEngine.exe will add support for Diablo 2 MPQ files.
+Adding an external [[StormLib.dll or libstorm.so|https://github.com/ladislav-zezula/StormLib]] next to DGEngine will add support for Diablo 2 MPQ files.
 
 Right now, you can load any of diablo 2's assets except level textures.
 
