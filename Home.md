@@ -1,6 +1,6 @@
 # Welcome to the DGEngine wiki!
 
-[![Build status](https://github.com/dgengin/DGEngine/workflows/CI/badge.svg)](https://github.com/dgengin/DGEngine/actions?query=workflow%3ACI)
+[![Build status](https://github.com/dgcor/DGEngine/workflows/CI/badge.svg)](https://github.com/dgcor/DGEngine/actions?query=workflow%3ACI)
 
 DGEngine is an implementation of the Diablo 1 game engine.
 It uses JSON files as configuration files.
