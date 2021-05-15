@@ -7,7 +7,7 @@ Tiled - http://www.mapeditor.org/
 ![tiled](https://user-images.githubusercontent.com/20025614/34648488-e4d7dd60-f391-11e7-86d8-2baf35bb46b2.png)
 ![tiled2](https://user-images.githubusercontent.com/20025614/34648489-e505d404-f391-11e7-92f4-baa378c88564.png)
 
-Here is a zip file with a few examples: [Tiled maps.zip](https://github.com/dgengin/DGEngine/files/1609670/Tiled.maps.zip)
+Here is a zip file with a few examples: [Tiled maps.zip](https://github.com/dgcor/DGEngine/files/1609670/Tiled.maps.zip)
 
 Texture images are not included for obvious reasons. only L1 textures are included, but modified (blurred) to avoid distributing copyrighted material.
 
