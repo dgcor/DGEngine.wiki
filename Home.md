@@ -5,6 +5,12 @@
 DGEngine is an implementation of the Diablo 1 game engine.
 It uses JSON files as configuration files.
 
+[Diablo video](https://user-images.githubusercontent.com/84206890/118375457-4e27c480-b5b1-11eb-8a11-241f9c136f53.mp4)
+
+[Hellfire video](https://user-images.githubusercontent.com/84206890/118375467-5d0e7700-b5b1-11eb-8c8b-83eeab4f50d6.mp4)
+
+[Diablo Extended video](https://user-images.githubusercontent.com/84206890/118375472-63045800-b5b1-11eb-9872-1016610e063f.mp4)
+
 You need the original Diablo game files either as an MPQ, zip or folder
 in order to run the engine. MPQ support was added to [[this|https://github.com/dgengin/physfs]] project.
 
@@ -43,6 +49,8 @@ Run the game like this:
 
 ![flare](https://user-images.githubusercontent.com/20025614/37241587-65586a1c-2453-11e8-87b8-1956eeb09acd.png)
 
+[Diablo Flare video](https://user-images.githubusercontent.com/84206890/118375470-60096780-b5b1-11eb-8d25-89d8e272d4ba.mp4)
+
 As of v0.2.1, DGEngine can run using [[Flare|http://flarerpg.org/]] gamefiles.
 
 To run with **Flare**, you need the following (flare/mods):
@@ -77,6 +85,8 @@ The files in the beta are not the same as in the original, so some things don't 
 ### Diablo 2
 
 ![Diablo 2](https://user-images.githubusercontent.com/20025614/62253488-e8734400-b3ed-11e9-9265-d37b89eea241.png)
+
+[Diablo 2 video](https://user-images.githubusercontent.com/84206890/118375560-d908bf00-b5b1-11eb-99c7-5e57673529b6.mp4)
 
 As of v0.3.7, DGEngine can run using Diablo 2 gamefiles.
 
@@ -137,7 +147,7 @@ is playing and the music will stop/restart if the volume reaches 0, just like th
 ![dgengine_15](https://user-images.githubusercontent.com/20025614/57727929-93dfe880-768a-11e9-9b20-5d97353beb66.png)
 ![dgengine_16](https://user-images.githubusercontent.com/20025614/57727930-93dfe880-768a-11e9-9b63-a5cc1942aaa7.png)
 
-Right now, the engine runs on Android, Linux and Windows.
+Right now, the engine runs on Linux and Windows.
 
 Other projects used in DGEngine:
 * PhysicsFS
