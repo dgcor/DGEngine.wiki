@@ -4,7 +4,7 @@ Actions can be used on button clicks, keyboard inputs, or timed events in the ga
 Actions are identified by their `name`.  
 Here is a list of all the actions supported by DGEngine:
 
-https://github.com/dgengin/DGEngine/blob/master/src/Parser/ParseAction.cpp
+https://github.com/dgcor/DGEngine/blob/master/src/Parser/ParseAction.cpp
 
 ## Control flow actions
 
